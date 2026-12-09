@@ -29,6 +29,7 @@ jobs:
   version:
     name: version
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     outputs:
       version: ${{ steps.version.outputs.version }}
       dry_run: ${{ steps.version.outputs.dry_run }}
@@ -149,6 +150,7 @@ jobs:
           - os: ubuntu-24.04-arm
             target: aarch64-unknown-linux-musl
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
     env:
       TARGET: ${{ matrix.target }}
     steps:
@@ -195,6 +197,7 @@ jobs:
     name: build (universal-apple-darwin)
     needs: version
     runs-on: macos-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -542,6 +545,7 @@ jobs:
           - os: windows-11-arm
             target: aarch64-pc-windows-msvc
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
     env:
       TARGET: ${{ matrix.target }}
     steps:
@@ -1049,6 +1053,7 @@ jobs:
     name: packages (deb, rpm)
     needs: [version, build-linux]
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: read
     env:
@@ -1125,6 +1130,7 @@ jobs:
     name: sbom
     needs: version
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: read
     env:
@@ -1184,6 +1190,7 @@ jobs:
     # Only a pushed tag publishes; a manual run is always a dry run, whatever the ref is called.
     if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') && needs.version.outputs.dry_run != 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write # to create the draft release and upload assets
       id-token: write # for cosign's Sigstore keyless (OIDC) signing
