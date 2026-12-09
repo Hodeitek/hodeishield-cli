@@ -1,4 +1,6 @@
 version: 2
+# Version updates run monthly. Security updates for vulnerable dependencies are separate:
+# they are not tied to this schedule and open pull requests as soon as an advisory is published.
 updates:
   # The root Cargo.toml is a workspace (api, cli, xtask) with a single root
   # Cargo.lock, so one entry at "/" covers every member.
@@ -6,12 +8,12 @@ updates:
     directory: "/"
     target-branch: "dev"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     # Wait a week after a new version is published before proposing it, so
     # newly released (and potentially malicious or unstable) versions age out.
     cooldown:
       default-days: 7
-    # One PR per week for all minor and patch bumps instead of one per crate.
+    # One PR per month for all minor and patch bumps instead of one per crate.
     groups:
       cargo-minor-patch:
         patterns:
@@ -30,7 +32,7 @@ updates:
     directory: "/"
     target-branch: "dev"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     cooldown:
       default-days: 7
     # Same grouping and major-version policy as the cargo entry above.
@@ -50,6 +52,6 @@ updates:
     directory: "/packaging/container"
     target-branch: "dev"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     cooldown:
       default-days: 7

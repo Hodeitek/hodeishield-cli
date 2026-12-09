@@ -63,7 +63,7 @@ dependency has a vulnerability and how it is reported to its maintainers are in
 [docs/third-party-components.md](docs/third-party-components.md). A pull request that adds a
 dependency answers its criteria in the description.
 
-Dependabot (`.github/dependabot.yml`) proposes cargo and GitHub Actions updates once a week, against
+Dependabot (`.github/dependabot.yml`) proposes cargo and GitHub Actions updates once a month, against
 `dev`, for versions published at least seven days earlier. Major versions are left to a person.
 
 `cargo deny check` and `cargo audit` run in CI on every pull request and every push to `dev` and
