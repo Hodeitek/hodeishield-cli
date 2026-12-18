@@ -158,8 +158,8 @@ check a download, see [verifying-releases.md](verifying-releases.md#5-platform-s
 
 ### Package repository key
 
-The APT and DNF package repository, once it is published, signs its indexes with its own OpenPGP
-key, which this document does not cover. The procedure after a revocation of that key is tracked
+The APT and DNF package repository, published since 0.6.0 at `packages.hodeishield.com`, signs its
+indexes with its own OpenPGP key, which this document does not cover. The procedure after a revocation of that key is tracked
 separately in [#114](https://github.com/Hodeitek/hodeishield-cli/issues/114).
 
 ## Who may change them

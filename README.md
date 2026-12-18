@@ -431,8 +431,8 @@ tag, with no long-lived key involved; put your version in the identity rather th
 
 From 0.2.0, `hodeishield.exe` is signed with Authenticode, so Windows accepts it;
 [docs/verifying-releases.md](docs/verifying-releases.md) shows how to check the signature. The macOS
-binary is not yet signed with an Apple Developer ID or notarized; that comes in a later release
-([#50](https://github.com/Hodeitek/hodeishield-cli/issues/50)). Until then, and for Windows versions
+binary is signed with an Apple Developer ID and notarized only in a release where that signing was
+switched on; the run summary and release notes say whether it was. Otherwise, and for Windows versions
 before 0.2.0, a copy downloaded with a browser can be blocked or flagged. The cosign check above is
 the proof that the file is genuine; once it passes, unblock the binary as follows.
 

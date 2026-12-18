@@ -102,9 +102,11 @@ in clear text unless you opt in to the plain-text token file, HTTPS only, no red
 
 Known limitations:
 
-- The macOS binary is not yet signed with an Apple Developer ID or notarized
-  ([#50](https://github.com/Hodeitek/hodeishield-cli/issues/50)); the Sigstore signature is the
-  proof that it is genuine (see
+- The macOS binary is signed with an Apple Developer ID and notarized only in a release where
+  that signing was switched on; the run summary and the release notes say whether it was. The
+  macOS `.pkg` is signed, notarized and stapled in the same case. The binary itself cannot be
+  stapled, so Gatekeeper checks it online. Where signing was skipped, the Sigstore signature is
+  the proof that it is genuine (see
   [If macOS or Windows blocks the binary](../README.md#if-macos-or-windows-blocks-the-binary)).
 - Use behind a TLS-inspecting proxy is verified in CI on Linux, macOS and Windows
   ([Networking](../README.md#networking-proxies-and-tls-inspection)).
@@ -115,9 +117,11 @@ Known limitations:
 ## Support period
 
 From 1.0.0, each major version is supported with security fixes for five years, and the fixes ship
-in the latest release of that major version. While a version is supported, security fixes stay
-available even after your HodeiShield subscription ends. How this applies to the current 0.x
-series, the end-of-support date of each major version and how end of support is announced are in
+in the latest release of that major version. The 0.x series receives security fixes in its latest
+release until 30 June 2028, and 1.0.0 will be released before 11 December 2027. While a version is
+supported, security fixes stay available even after your HodeiShield subscription ends, and each
+signed release stays available for download for at least ten years after its release. The
+end-of-support date of each major version and how end of support is announced are in
 [SECURITY.md](../SECURITY.md#supported-versions).
 
 ## Updating
