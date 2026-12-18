@@ -142,7 +142,8 @@ subscription has ended: every release is a public download, and installing or up
 never requires a subscription.
 
 **Before 1.0.** Version 1.0.0 will be released before 11 December 2027. Security fixes for the 0.x
-series go into the latest 0.x release, and the series receives them until 30 June 2028. The five years for version 1 start at the release of 1.0.0.
+series go into the latest 0.x release, and the series receives them until 30 June 2028. The five
+years for version 1 start at the release of 1.0.0.
 
 **Availability.** Each signed release, with its signatures and SBOM, stays available for download
 for at least ten years after its release (Article 13(9) of the Cyber Resilience Act).
@@ -196,7 +197,7 @@ them to the right team.
 - Releases are signed keylessly with Sigstore from GitHub Actions and carry SLSA provenance; no
   long-lived key is involved in those signatures. The Windows executable and installer are also
   signed with Authenticode through Azure Artifact Signing, whose key never leaves that service. The
-  APT and DNF package repository, once published, has its own OpenPGP key
+  APT and DNF package repository, published since 0.6.0, has its own OpenPGP key
   ([#114](https://github.com/Hodeitek/hodeishield-cli/issues/114)). See
   [docs/verifying-releases.md](docs/verifying-releases.md) and
   [docs/release-signing.md](docs/release-signing.md).

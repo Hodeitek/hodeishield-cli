@@ -97,7 +97,8 @@ first one that contains this file were published before this documentation exist
 | Secure distribution of updates | Signed releases with checksums, Sigstore signatures and SLSA provenance ([verifying-releases.md](verifying-releases.md), [release-signing.md](release-signing.md)); the update command of each channel is in [user-information.md](user-information.md#updating). The CLI does not update itself ([risk-assessment.md](risk-assessment.md#no-automatic-updates)) |
 
 Not yet available: the procedure for the reports of Article 14 to the CSIRT and ENISA, which is not
-documented in this repository yet. The APT and DNF repositories are not published yet; their signing key is described
+documented in this repository yet. The APT and DNF repositories are published at
+`packages.hodeishield.com`; their signing key is described
 in [release-signing.md](release-signing.md#package-repository-key).
 
 ### (c) Production and monitoring
@@ -114,7 +115,7 @@ weekly after the release are listed under [Test reports](#6-test-reports).
 ## 3. Cybersecurity risk assessment
 
 [risk-assessment.md](risk-assessment.md) is the assessment of Article 13(2) to (4): assets, threats
-T1 to T13 and their controls, how each requirement of Annex I, Part I and Part II is met or why it
+T1 to T14 and their controls, how each requirement of Annex I, Part I and Part II is met or why it
 does not apply, the decisions behind them, and the residual risks. It is reviewed as described in
 [Review](risk-assessment.md#review).
 

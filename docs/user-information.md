@@ -102,9 +102,11 @@ in clear text unless you opt in to the plain-text token file, HTTPS only, no red
 
 Known limitations:
 
-- The macOS binary is not yet signed with an Apple Developer ID or notarized
-  ([#50](https://github.com/Hodeitek/hodeishield-cli/issues/50)); the Sigstore signature is the
-  proof that it is genuine (see
+- The macOS binary is signed with an Apple Developer ID and notarized only in a release where
+  that signing was switched on; the run summary and the release notes say whether it was. The
+  macOS `.pkg` is signed, notarized and stapled in the same case. The binary itself cannot be
+  stapled, so Gatekeeper checks it online. Where signing was skipped, the Sigstore signature is
+  the proof that it is genuine (see
   [If macOS or Windows blocks the binary](../README.md#if-macos-or-windows-blocks-the-binary)).
 - Use behind a TLS-inspecting proxy is verified in CI on Linux, macOS and Windows
   ([Networking](../README.md#networking-proxies-and-tls-inspection)).
