@@ -124,9 +124,12 @@ The information used to determine the support period (Article 13(8)) is this sec
 [SECURITY.md](../SECURITY.md#supported-versions), which is the commitment made to users.
 
 - **Period.** From 1.0.0, each major version receives security fixes for five years, counted from
-  the release of its first version. Until 1.0.0 is released, the 0.x series has no end-of-support
-  date and security fixes go into the latest 0.x release. The end date of version 1 is set when
-  1.0.0 is released and is then published in SECURITY.md and in the release notes.
+  the release of its first version. Version 1.0.0 will be released before 11 December 2027. The 0.x series
+  receives security fixes in its latest release until 30 June 2028. The five years for version 1
+  start at the release of 1.0.0, and its end date is then published in SECURITY.md and in the
+  release notes.
+- **Availability of releases.** Each signed release, with its signatures and SBOM, stays available
+  for download for at least ten years after its release (Article 13(9)).
 - **Rationale.**
   - Expected time in use. `hodeishield` is a command-line client for a SaaS service that
     organisations use. It is installed on workstations, servers and CI runners

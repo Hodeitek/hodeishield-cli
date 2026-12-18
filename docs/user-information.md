@@ -115,9 +115,11 @@ Known limitations:
 ## Support period
 
 From 1.0.0, each major version is supported with security fixes for five years, and the fixes ship
-in the latest release of that major version. While a version is supported, security fixes stay
-available even after your HodeiShield subscription ends. How this applies to the current 0.x
-series, the end-of-support date of each major version and how end of support is announced are in
+in the latest release of that major version. The 0.x series receives security fixes in its latest
+release until 30 June 2028, and 1.0.0 will be released before 11 December 2027. While a version is
+supported, security fixes stay available even after your HodeiShield subscription ends, and each
+signed release stays available for download for at least ten years after its release. The
+end-of-support date of each major version and how end of support is announced are in
 [SECURITY.md](../SECURITY.md#supported-versions).
 
 ## Updating

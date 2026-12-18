@@ -141,12 +141,15 @@ Security fixes stay available to you while your version is supported, even if yo
 subscription has ended: every release is a public download, and installing or updating the CLI
 never requires a subscription.
 
-**Before 1.0.** While the 0.x series is current, security fixes go into the latest 0.x release.
-The 0.x series has no end-of-support date until 1.0.0 is released.
+**Before 1.0.** Version 1.0.0 will be released before 11 December 2027. Security fixes for the 0.x
+series go into the latest 0.x release, and the series receives them until 30 June 2028. The five years for version 1 start at the release of 1.0.0.
+
+**Availability.** Each signed release, with its signatures and SBOM, stays available for download
+for at least ten years after its release (Article 13(9) of the Cyber Resilience Act).
 
 | Version | Supported | Security fixes until |
 |---|---|---|
-| 0.x | Yes, in the latest 0.x release | No end date until 1.0.0 is released |
+| 0.x | Yes, in the latest 0.x release | June 2028 (30 June 2028) |
 
 The end-of-support date of each major version is published in this table and in the release
 notes. Twelve months before a major version's support ends, an end-of-support notice is published
